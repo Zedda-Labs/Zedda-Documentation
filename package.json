@@ -1,6 +1,6 @@
 {
   "name": "zedda-documentation",
-  "version": "0.4.9",
+  "version": "0.4.9.1",
   "description": "Zedda static documentation portal",
   "private": true,
   "scripts": {
